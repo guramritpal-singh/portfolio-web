@@ -279,6 +279,44 @@ export const DATA = {
   // On a project's page, empty lists are left out
   projects: [
     {
+      id: 11, // page address: /projects/11
+      title: "Crop Guide: Website for a Farming App",
+      active: false,
+      description:
+        "A two-language website for Crop Guide, an Android app in testing that gives farmers in Punjab, India a crop calendar and advice. It explains the app in Punjabi and English on one scrolling page.",
+      features: [
+        "Every page in Punjabi and English, and the site remembers the visitor's choice",
+        "A tour of the app with screenshots: today's tasks, season calendar, weather, and questions to experts or an AI assistant",
+        "Three-step guide to getting started, and an email link to ask for an account",
+        "Public privacy policy and account-deletion pages, which Google Play requires",
+        "Farmer Portal button that opens the sign-in page",
+      ],
+      contributions: [
+        "Designed and built the site as a React single-page app, hosted on Cloudflare with its own domain",
+        "Wrote a check that stops a build when the Punjabi and English text don't match up",
+      ],
+      stack: [
+        { term: "Frontend", detail: "React 19 single-page app, built with Vite" },
+        { term: "Legal pages", detail: "plain HTML and CSS that work without JavaScript" },
+        { term: "Hosting", detail: "Cloudflare Workers, serving static files" },
+      ],
+      technologies: ["React", "Vite", "JavaScript", "CSS", "Cloudflare"],
+      links: [
+        {
+          type: "Live site",
+          href: "https://cropguide.app/",
+          icon: <Globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/guramritpal-singh/cropguide",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+    {
       id: 10, // page address: /projects/10
       title: "Fernstone Gardens: Landscaping Website",
       active: false,
