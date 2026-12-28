@@ -409,33 +409,6 @@ export const DATA = {
       video: "",
     },
     {
-      id: 3, // page address: /projects/3
-      title: "Real Estate Listing Management Software",
-      active: false,
-      description:
-        "Custom web software that gives Edmonton realtors their own branded home-search sites. Realtors manage properties and clients from a dashboard, and each client searches listings on their realtor's site.",
-      features: [
-        "A branded home-search site for each realtor",
-        "Property search and management, with live listing data",
-        "Client shortlists of saved homes",
-        "City of Edmonton data shown alongside listings",
-        "Realtor onboarding and accounts",
-        "Dashboard of each realtor's current customer dealings",
-      ],
-      contributions: ["Built the software as a custom web application: the frontend and the backend API"],
-      stack: [
-        { term: "Frontend", detail: "Next.js 16: the realtor dashboard and each realtor's client site" },
-        { term: "Backend", detail: "Spring Boot 4.2 API for accounts, shortlists and data connectors" },
-        { term: "Listing data", detail: "Repliers connector for property listings" },
-        { term: "City data", detail: "City of Edmonton open data" },
-        { term: "Database", detail: "SQL Server" },
-      ],
-      technologies: ["Next.js", "React", "Java", "Spring Boot", "SQL Server", "Repliers API"],
-      links: [],
-      image: "",
-      video: "",
-    },
-    {
       id: 4, // page address: /projects/4
       title: "Storefront Supply Management Mobile App",
       active: true,
@@ -492,67 +465,6 @@ export const DATA = {
           icon: <Icons.github className="size-3" />,
         },
       ],
-      image: "",
-      video: "",
-    },
-    {
-      id: 6, // page address: /projects/6
-      title: "Business Management System (BMS)",
-      active: false,
-      description:
-        "A business management system with a Next.js frontend and a user interface built from React components.",
-      features: [],
-      contributions: [],
-      stack: [
-        { term: "Frontend", detail: "Next.js, with React for the user interface" },
-      ],
-      technologies: ["Next.js", "React"],
-      links: [],
-      image: "",
-      video: "",
-    },
-    {
-      id: 7, // page address: /projects/7
-      title: "Organization ERP System",
-      active: false,
-      description:
-        "An ERP (enterprise resource planning) system for an organization: a Spring Boot REST API and a Next.js back-office web app, kept together in one repository. A separate storefront app works alongside it.",
-      features: [
-        "Back-office web app for running the organization's operations",
-        "The browser never calls the ERP directly: the web app's gateway adds the login token and forwards each request to the API",
-        "Backend and screens change together, so a new screen and the endpoint it needs ship in one commit",
-      ],
-      contributions: [],
-      stack: [
-        { term: "Backend", detail: "Spring Boot REST API, organized as a multi-module Maven project" },
-        { term: "Gateway", detail: "server-side routes in the web app that attach the login token and forward requests to the API" },
-        { term: "Frontend", detail: "Next.js back-office app with React UI components" },
-      ],
-      technologies: ["Java", "Spring Boot", "Maven", "REST API", "Next.js", "React"],
-      links: [],
-      image: "",
-      video: "",
-    },
-    {
-      id: 8, // page address: /projects/8
-      title: "Vehicle Tracking System",
-      active: false,
-      description:
-        "A vehicle tracking system with live tracking, overspeed alerts, historical data, and geofencing. I integrated JMS for live tracking, integrated Google Maps and Bing Maps, and wrote the backend business logic for the services.",
-      features: [
-        "Live vehicle tracking",
-        "Overspeed alerts",
-        "Historical data",
-        "Geofencing",
-      ],
-      contributions: [
-        "Integrated JMS for live tracking",
-        "Integrated Google Maps and Bing Maps",
-        "Wrote the backend business logic for the services",
-      ],
-      stack: [],
-      technologies: ["Java", "JMS", "Google Maps", "Bing Maps"],
-      links: [],
       image: "",
       video: "",
     },
