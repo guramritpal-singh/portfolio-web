@@ -280,27 +280,35 @@ export const DATA = {
   projects: [
     {
       id: 11, // page address: /projects/11
-      title: "Crop Guide: Website for a Farming App",
+      title: "Crop Guide: Crop Calendar and Advice App",
       active: false,
       description:
-        "A two-language website for Crop Guide, an Android app in testing that gives farmers in Punjab, India a crop calendar and advice. It explains the app in Punjabi and English on one scrolling page.",
+        "An app for farmers in Punjab, India that shows what each crop needs, from sowing to harvest. It combines a crop timeline, local weather and farming advice, in Punjabi and English. The Android app is in testing.",
       features: [
-        "Every page in Punjabi and English, and the site remembers the visitor's choice",
-        "A tour of the app with screenshots: today's tasks, season calendar, weather, and questions to experts or an AI assistant",
-        "Three-step guide to getting started, and an email link to ask for an account",
-        "Public privacy policy and account-deletion pages, which Google Play requires",
-        "Farmer Portal button that opens the sign-in page",
+        "Crop timeline: every task for the season, worked out from the farmer's sowing date and grouped by crop stage",
+        "Today screen: what is overdue, due now and coming up for each crop, with buttons to mark a task done or skipped",
+        "Weather: a 7-day forecast for the district of each field, and notices on tasks when the weather matters",
+        "Notifications: task reminders, weather and disease alerts, and expert answers, in an inbox or on the phone",
+        "Expert advice: farmers send a question, note or photo and get an answer",
+        "AI assistant: typed or spoken questions, answered with sources and a confidence score. Answers it isn't sure of are held back",
+        "Farm records: fields, crops, photos, wheat irrigation and harvests",
+        "Works offline: saved information opens without a network and syncs later",
       ],
       contributions: [
-        "Designed and built the site as a React single-page app, hosted on Cloudflare with its own domain",
-        "Wrote a check that stops a build when the Punjabi and English text don't match up",
+        "Built the Android app for farmers, with an offline copy of their data on the phone",
+        "Built the web app where experts answer questions, publish alerts and check advice",
+        "Built the backend for crop timelines, weather, reminders and AI answers drawn from Punjab Agricultural University booklets",
+        "Designed and launched the public website at cropguide.app, in both languages",
       ],
       stack: [
-        { term: "Frontend", detail: "React 19 single-page app, built with Vite" },
-        { term: "Legal pages", detail: "plain HTML and CSS that work without JavaScript" },
-        { term: "Hosting", detail: "Cloudflare Workers, serving static files" },
+        { term: "Mobile", detail: "Flutter app for Android, with SQLite for offline use and Firebase for phone notifications" },
+        { term: "Web app", detail: "Next.js, for farmers, experts and admins" },
+        { term: "Backend", detail: "Java 17 and Spring Boot 3.5, with PostgreSQL" },
+        { term: "AI", detail: "Claude, with a Python service that helps find the right passages in the farming booklets" },
+        { term: "Weather data", detail: "Open-Meteo forecasts" },
+        { term: "Website", detail: "React and Vite, hosted on Cloudflare" },
       ],
-      technologies: ["React", "Vite", "JavaScript", "CSS", "Cloudflare"],
+      technologies: ["Flutter", "Next.js", "React", "Java", "Spring Boot", "PostgreSQL", "Python", "Claude", "Firebase", "Cloudflare"],
       links: [
         {
           type: "Live site",
@@ -308,7 +316,7 @@ export const DATA = {
           icon: <Globe className="size-3" />,
         },
         {
-          type: "Source",
+          type: "Website source",
           href: "https://github.com/guramritpal-singh/cropguide",
           icon: <Icons.github className="size-3" />,
         },
